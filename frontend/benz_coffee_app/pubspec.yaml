@@ -1,0 +1,30 @@
+name: benz_coffee
+description: Benz Coffee Management System
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  file_picker: ^13.3.2
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^11.2.0
+  google_fonts: ^6.1.0 # For Poppins and Inter fonts
+  http: ^1.6.0
+  image_picker: ^1.2.4
+  intl: ^0.18.1
+  pdf: ^3.12.0
+  printing: ^5.14.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+dependency_overrides:
+  image: 4.5.4
+

@@ -1,0 +1,16 @@
+# Flutter generated files
+**/.dart_tool/
+**/build/
+
+# Django generated files
+**/__pycache__/
+**/*.pyc
+**/venv/
+**/.venv/
+
+# Local databases and secrets
+**/db.sqlite3
+**/.env
+
+# Generated build reports
+**/build/

@@ -1,0 +1,74 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Additional Flutter generated files
+.flutter-plugins
+
+# Local Windows build files
+CMakeCache.txt
+CMakeFiles/
+
+# Archives
+*.zip
+
+# Flutter Generated Files (Ignoring all of them across platforms)
+**/generated_plugin_registrant.*
+**/generated_plugins.cmake
+**/GeneratedPluginRegistrant.swift
+backups/mock_original_repository.dart
+backups/models_original.dart
+backups/production_original.dart
+backups/dashboard_screen_original.dart
+backups/inventory_screen_original.dart
+backups/app_shell_original.dart
+backups/reports_original.dart
+backups/recipes_original.dart
+backups/audit_log_new.dart

@@ -1,0 +1,55 @@
+
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Django Backend",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "manage.py",
+        "runserver",
+        "127.0.0.1:8000"
+      ],
+      "options": {
+        "cwd": "C:\\Users\\Cash\\BACKEND-Benz_InventorySystem"
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "django",
+        "pattern": {
+          "regexp": "^$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "Starting development server at",
+          "endsPattern": "Quit the server with CTRL-BREAK"
+        }
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "Run Flutter on Chrome",
+      "type": "shell",
+      "command": "flutter",
+      "args": [
+        "run",
+        "-d",
+        "chrome"
+      ],
+      "options": {
+        "cwd": "C:\\Users\\Cash\\benz_coffee_app"
+      },
+      "dependsOn": "Start Django Backend",
+      "dependsOrder": "sequence",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}
