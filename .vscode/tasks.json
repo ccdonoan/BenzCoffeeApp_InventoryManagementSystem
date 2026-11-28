@@ -1,0 +1,23 @@
+
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Benz Coffee App",
+      "type": "shell",
+      "command": "Start-Process -FilePath 'python' -ArgumentList 'manage.py','runserver','127.0.0.1:8000' -WorkingDirectory '${workspaceFolder}\\backend\\BACKEND-Benz_InventorySystem' -NoNewWindow; $ready = $false; for ($i = 0; $i -lt 30; $i++) { try { $response = Invoke-WebRequest -Uri 'http://127.0.0.1:8000/api/ingredients/' -TimeoutSec 2; if ($response.StatusCode -eq 200) { $ready = $true; break } } catch { Start-Sleep -Seconds 1 } }; if (-not $ready) { Write-Error 'Django did not become ready. Flutter was not started.'; exit 1 }; Set-Location '${workspaceFolder}\\frontend\\benz_coffee_app'; flutter run -d chrome",
+      "options": {
+        "shell": {
+          "executable": "powershell.exe",
+          "args": [
+            "-NoProfile",
+            "-ExecutionPolicy",
+            "Bypass",
+            "-Command"
+          ]
+        }
+      },
+      "problemMatcher": []
+    }
+  ]
+}
